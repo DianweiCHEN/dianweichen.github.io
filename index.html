@@ -10,8 +10,8 @@
   <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260630">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261214">
   <!-- 访问统计：到 https://analytics.google.com 创建 GA4 媒体资源，用你的 Measurement ID 替换下方 G-XXXXXXXXXX -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>
@@ -22,379 +22,283 @@
   </script>
 </head>
 <body>
-  <div class="page-wrap">
-    <div class="umd-topbar" aria-hidden="true"></div>
-    <div class="layout">
-      <aside class="sidebar">
-        <figure class="sidebar-portrait">
-          <img src="assets/selfie.jpg" alt="Dianwei Chen" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div class="hero-placeholder" style="display:none;" aria-hidden="true">Photo</div>
-        </figure>
-        <a href="#" class="logo-wrap sidebar-name" data-tab="home">
-          <span class="logo">Dianwei Chen</span>
-        </a>
+  <div class="layout">
+    <aside class="sidebar">
+      <img class="sidebar-photo" src="assets/selfie.jpg" alt="Dianwei Chen" onerror="this.style.display='none'">
+      <div class="sidebar-id">
+        <h1 class="sidebar-name"><a href="#" class="logo-wrap" data-tab="home">Dianwei Chen</a></h1>
         <p class="sidebar-tagline">Ph.D. Candidate<br>Civil &amp; Environmental Engineering<br>University of Maryland</p>
-        <nav class="nav" role="tablist">
-          <a href="#" class="nav-link active" data-tab="home" role="tab" aria-selected="true">Home</a>
-          <a href="#" class="nav-link" data-tab="publications" role="tab" aria-selected="false">Publications</a>
-          <a href="#" class="nav-link" data-tab="cv" role="tab" aria-selected="false">CV</a>
-          <a href="#" class="nav-link" data-tab="transcript" role="tab" aria-selected="false">Transcript</a>
-          <a href="#" class="nav-link" data-tab="news" role="tab" aria-selected="false">News</a>
-          <a href="#" class="nav-link" data-tab="services" role="tab" aria-selected="false">Services</a>
-          <a href="#" class="nav-link" data-tab="personal" role="tab" aria-selected="false">Personal</a>
-        </nav>
-        <div class="sidebar-links">
-          <a href="mailto:dwchen98@umd.edu" class="icon-link" title="Email">Email</a>
-          <a href="https://scholar.google.com/citations?user=0EVALfUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="icon-link" title="Google Scholar">Scholar</a>
-          <a href="https://github.com/DianweiCHEN" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub">GitHub</a>
-          <a href="https://www.linkedin.com/in/dianwei-chen-513092185/" target="_blank" rel="noopener noreferrer" class="icon-link" title="LinkedIn">LinkedIn</a>
-        </div>
-      </aside>
+      </div>
+      <nav class="nav" role="tablist">
+        <a href="#" class="nav-link active" data-tab="home" role="tab" aria-selected="true">Home</a>
+        <a href="#" class="nav-link" data-tab="publications" role="tab" aria-selected="false">Publications</a>
+        <a href="#" class="nav-link" data-tab="cv" role="tab" aria-selected="false">CV</a>
+        <a href="#" class="nav-link" data-tab="transcript" role="tab" aria-selected="false">Transcript</a>
+        <a href="#" class="nav-link" data-tab="news" role="tab" aria-selected="false">News</a>
+        <a href="#" class="nav-link" data-tab="services" role="tab" aria-selected="false">Services</a>
+        <a href="#" class="nav-link" data-tab="personal" role="tab" aria-selected="false">Personal</a>
+      </nav>
+      <div class="sidebar-links">
+        <a href="mailto:dwchen98@umd.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=0EVALfUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+        <a href="https://github.com/DianweiCHEN" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/dianwei-chen-513092185/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </aside>
 
-      <div class="content">
-        <main class="main">
-      <!-- HOME -->
-      <section id="panel-home" class="panel active" role="tabpanel">
-        <div class="content-block content-block--intro">
-          <h1 class="hero-title">Dianwei Chen</h1>
-          <div class="hero-av-pills" aria-hidden="true">
-            <span class="hero-av-pill">AV Safety</span>
-            <span class="hero-av-pill">Digital Twins</span>
-            <span class="hero-av-pill">Simulation</span>
-          </div>
-          <p class="hero-toolchain">CARLA · SUMO · ROS · PRGP</p>
-          <p class="hero-lead">I build simulation and AI tools to make <strong>autonomous vehicles</strong> safer—especially when the road gets icy, the scenario gets messy, or the AI hits an edge case.</p>
-          <div class="stats-row">
-            <div class="stat-card">
-              <div class="stat-number" data-count="13">13</div>
-              <div class="stat-label">Publications</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-number" data-count="6">6</div>
-              <div class="stat-label">Published</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-number" data-count="7">7</div>
-              <div class="stat-label">Preprints</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-number" data-count="3">3</div>
-              <div class="stat-label">Universities</div>
-            </div>
-          </div>
-        </div>
-        <div class="content-block content-block--featured">
-          <h2>Featured work</h2>
-          <div class="featured-grid">
-            <a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer" class="featured-card">
-              <span class="featured-tag">FRL · 2026</span>
-              <span class="featured-title">Twin-Aware Federated RL</span>
-              <span class="featured-desc">Securing collaborative AV learning against poisoning via twin-aware federated reinforcement learning.</span>
-              <span class="featured-cta" aria-hidden="true">arXiv →</span>
-            </a>
-            <a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer" class="featured-card">
-              <span class="featured-tag">VLA · 2026</span>
-              <span class="featured-title">SALSA — Safe Social Navigation</span>
-              <span class="featured-desc">Annotation-free post-training for vision–language–action models; 86% fewer near-collisions on SCAND and real-world deployment.</span>
-              <span class="featured-cta" aria-hidden="true">arXiv →</span>
-            </a>
-            <a href="#" class="featured-card nav-inline" data-tab="publications">
-              <span class="featured-tag">ICDCS · 2026</span>
-              <span class="featured-title">Network Digital Untwinning</span>
-              <span class="featured-desc">Backward optimization of digital twins — IEEE 46th ICDCS 2026, Seoul.</span>
-              <span class="featured-cta" aria-hidden="true">Publications →</span>
-            </a>
-            <a href="https://arxiv.org/abs/2502.00262" target="_blank" rel="noopener noreferrer" class="featured-card">
-              <span class="featured-tag">IV Workshops · 2026</span>
-              <span class="featured-title">INSIGHT</span>
-              <span class="featured-desc">Vision–language models for context-aware hazard detection and reasoning — IEEE IV 2026 Workshops.</span>
-              <span class="featured-cta" aria-hidden="true">arXiv →</span>
-            </a>
-          </div>
-        </div>
-        <div class="content-block content-block--homenews">
-          <h2>Latest news</h2>
-          <ul class="home-news" role="list">
-            <li class="home-news-item">
-              <span class="home-news-date">Jul 2026</span>
-              <span class="home-news-text">New preprint on twin-aware federated RL for securing autonomous vehicle systems. <a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer">arXiv</a></span>
-            </li>
-            <li class="home-news-item">
-              <span class="home-news-date">Jun 2026</span>
-              <span class="home-news-text">Transportation generative AI agent guideline now on arXiv. <a href="https://arxiv.org/abs/2606.29014" target="_blank" rel="noopener noreferrer">arXiv</a></span>
-            </li>
-            <li class="home-news-item">
-              <span class="home-news-date">Jun 2026</span>
-              <span class="home-news-text">New preprint <em>SALSA</em> on safe social navigation with vision–language–action models. <a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer">arXiv</a></span>
-            </li>
-          </ul>
-          <p class="home-news-more"><a href="#" class="nav-inline" data-tab="news">All news →</a></p>
-        </div>
-        <div class="content-block content-block--about">
-          <h2>About me</h2>
-          <blockquote class="about-quote">All models are wrong, but some are useful. <cite>— George Box</cite></blockquote>
+    <div class="content">
+      <main class="main">
+        <!-- HOME -->
+        <section id="panel-home" class="panel active" role="tabpanel">
+          <p class="lead">I build simulation and AI tools to make autonomous vehicles safer—especially when the road gets icy, the scenario gets messy, or the AI hits an edge case.</p>
+
           <div class="prose">
-            <p>I'm <strong>Dianwei Chen</strong>, a Ph.D. candidate in <strong>Civil &amp; Environmental Engineering</strong> at the <strong>University of Maryland, College Park</strong>, advised by <strong>Prof. Terry Yang</strong>. I'm part of the <strong>M-Trail Lab</strong>, where we work on cyberinfrastructure and digital twins for transportation. Before UMD, I received my M.S. in Electrical &amp; Computer Engineering from <strong>The Ohio State University</strong> (with Prof. Keith Redmill and Prof. Umit Özgüner) and my B.E. from <strong>Zhejiang University</strong>.</p>
-            <p>My research sits at the intersection of <strong>reinforcement learning</strong>, <strong>digital twins</strong>, <strong>AV safety evaluation</strong>, and <strong>vision–language models</strong>. I focus on <em>how to test and validate autonomous systems in conditions that are hard to replicate in the real world</em>—winter weather, rare pedestrian behaviors, and safety-critical edge cases. To do that, I build and use high-fidelity simulation (e.g. <strong>CARLA–SUMO</strong> co-simulation), physics-informed models such as <strong>Physics Regularized Gaussian Processes (PRGP)</strong>, and RL-based behavior models to stress-test AVs and find failure modes before they hit the road.</p>
-            <p>I also work on the bridge from simulation to deployment: I've contributed to <strong>ROS and Autoware</strong> integration on real test vehicles (including PCD mapping and trajectory planning) and care deeply about open-source, reproducible tools for the AV and smart-transportation community.</p>
+            <p>I'm a Ph.D. candidate in Civil &amp; Environmental Engineering at the University of Maryland, College Park, advised by Prof. Terry Yang. I'm part of the M-Trail Lab, where we work on cyberinfrastructure and digital twins for transportation. Before UMD, I received my M.S. in Electrical &amp; Computer Engineering from The Ohio State University (with Prof. Keith Redmill and Prof. Umit Özgüner) and my B.E. from Zhejiang University.</p>
+            <p>My research sits at the intersection of reinforcement learning, digital twins, AV safety evaluation, and vision–language models. I focus on <em>how to test and validate autonomous systems in conditions that are hard to replicate in the real world</em>—winter weather, rare pedestrian behaviors, and safety-critical edge cases. To do that, I build and use high-fidelity simulation (e.g. CARLA–SUMO co-simulation), physics-informed models such as Physics Regularized Gaussian Processes (PRGP), and RL-based behavior models to stress-test AVs and find failure modes before they hit the road.</p>
+            <p>I also work on the bridge from simulation to deployment: I've contributed to ROS and Autoware integration on real test vehicles (including PCD mapping and trajectory planning) and care deeply about open-source, reproducible tools for the AV and smart-transportation community.</p>
             <p>If you're interested in collaboration, internships, or just talking about safe autonomy and digital twins, feel free to <a href="mailto:dwchen98@umd.edu">reach out</a>.</p>
           </div>
-        </div>
-        <div class="content-block content-block--research">
-          <h2>Research interests</h2>
-          <ul class="tag-list" role="list">
-            <li>Reinforcement Learning for AV control</li>
-            <li>Digital Twins & simulation</li>
-            <li>Autonomous Vehicle Safety</li>
-            <li>Vision Large Language Models</li>
-            <li>Vision-Language-Action (VLA) models</li>
-            <li>CARLA-SUMO co-simulation</li>
-            <li>Physics Regularized Gaussian Process (PRGP)</li>
-            <li>Pedestrian behavior & edge-case AV failures</li>
+          <p class="quote">“All models are wrong, but some are useful.” — George Box</p>
+
+          <h2>News</h2>
+          <ul class="dated-list" role="list">
+            <li>
+              <span class="date">Jul 2026</span>
+              <span>New preprint on twin-aware federated RL for securing autonomous vehicle systems. <a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+            </li>
+            <li>
+              <span class="date">Jun 2026</span>
+              <span>Transportation generative AI agent guideline now on arXiv. <a href="https://arxiv.org/abs/2606.29014" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+            </li>
+            <li>
+              <span class="date">Jun 2026</span>
+              <span>New preprint <em>SALSA</em> on safe social navigation with vision–language–action models. <a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+            </li>
           </ul>
-        </div>
-        <div class="content-block content-block--timeline">
-          <h2>Timeline</h2>
-          <p class="prose intro">Education and research path.</p>
-          <ol class="timeline" role="list">
-            <li class="timeline-item">
-              <span class="timeline-dot" aria-hidden="true"></span>
-              <span class="timeline-date">Undergraduate</span>
-              <span class="timeline-title">B.E., Zhejiang University</span>
-              <span class="timeline-desc">Engineering foundation before graduate study in the U.S.</span>
+          <p class="more"><a href="#" class="nav-inline" data-tab="news">All news →</a></p>
+
+          <h2>Selected work</h2>
+          <ul class="selected-list" role="list">
+            <li>
+              <a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer">Twin-Aware Federated RL</a>
+              <span class="meta">FRL · 2026</span>
+              <p>Securing collaborative AV learning against poisoning via twin-aware federated reinforcement learning.</p>
             </li>
-            <li class="timeline-item">
-              <span class="timeline-dot" aria-hidden="true"></span>
-              <span class="timeline-date">Graduate · 2023</span>
-              <span class="timeline-title">M.S. in Electrical &amp; Computer Engineering, The Ohio State University</span>
-              <span class="timeline-desc">Research with Prof. Keith Redmill and Prof. Umit Özgüner; thesis on deep RL and adversarial pedestrian modeling (IEEE IV 2023).</span>
+            <li>
+              <a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer">SALSA — Safe Social Navigation</a>
+              <span class="meta">VLA · 2026</span>
+              <p>Annotation-free post-training for vision–language–action models; 86% fewer near-collisions on SCAND and real-world deployment.</p>
             </li>
-            <li class="timeline-item timeline-item--current">
-              <span class="timeline-dot" aria-hidden="true"></span>
-              <span class="timeline-date">Present</span>
-              <span class="timeline-title">Ph.D. in Civil &amp; Environmental Engineering, University of Maryland</span>
-              <span class="timeline-desc">M-Trail Lab, advised by Prof. Terry Yang — digital twins, AV safety, simulation (CARLA–SUMO), and vision–language models for edge-case evaluation.</span>
+            <li>
+              <a href="https://arxiv.org/abs/2605.00169" target="_blank" rel="noopener noreferrer">Network Digital Untwinning</a>
+              <span class="meta">ICDCS · 2026</span>
+              <p>Backward optimization of digital twins — IEEE 46th ICDCS 2026, Seoul.</p>
             </li>
-          </ol>
-        </div>
-        <div class="content-block visitor-globe-block">
-          <h2>Visitors &amp; fun</h2>
-          <p class="prose intro">Live visitor map by <a href="https://mapmyvisitors.com/web/1c38n" target="_blank" rel="noopener noreferrer">Map My Visitors</a>. Below: page views, GitHub, and a random research tip.</p>
-          <div class="widgets-row" role="region" aria-label="Widgets">
-            <div class="widget-card widget-views">
-              <span class="widget-icon" aria-hidden="true">👁</span>
-              <div class="widget-views-count" id="page-view-count">—</div>
-              <span class="widget-views-label">page views</span>
-            </div>
-            <a href="https://github.com/DianweiCHEN" target="_blank" rel="noopener noreferrer" class="widget-card widget-github">
-              <img src="https://github-readme-stats.vercel.app/api?username=DianweiCHEN&amp;show_icons=true&amp;hide_border=true&amp;bg_color=fafafa&amp;title_color=e21833&amp;icon_color=e21833&amp;text_color=4a4a55" alt="GitHub stats for DianweiCHEN" class="widget-github-img">
-              <span class="widget-github-label">My GitHub →</span>
-            </a>
-            <div class="widget-card widget-tip">
-              <span class="widget-tip-title">Research tip</span>
-              <p class="widget-tip-text" id="research-tip-text">Loading…</p>
-            </div>
-          </div>
-          <div class="widget-clock" aria-hidden="true">
-            <span class="widget-clock-label">College Park, MD</span>
-            <time class="widget-clock-time" id="local-time" datetime="">—</time>
-          </div>
+            <li>
+              <a href="https://arxiv.org/abs/2502.00262" target="_blank" rel="noopener noreferrer">INSIGHT</a>
+              <span class="meta">IV Workshops · 2026</span>
+              <p>Vision–language models for context-aware hazard detection and reasoning — IEEE IV 2026 Workshops.</p>
+            </li>
+          </ul>
+          <p class="more"><a href="#" class="nav-inline" data-tab="publications">All publications →</a></p>
+
+          <h2>Research interests</h2>
+          <ul class="plain-list two-col" role="list">
+            <li>Reinforcement learning for AV control</li>
+            <li>Digital twins &amp; simulation</li>
+            <li>Autonomous vehicle safety</li>
+            <li>Vision large language models</li>
+            <li>Vision-language-action (VLA) models</li>
+            <li>CARLA–SUMO co-simulation</li>
+            <li>Physics Regularized Gaussian Process (PRGP)</li>
+            <li>Pedestrian behavior &amp; edge-case AV failures</li>
+          </ul>
+
+          <h2>Education</h2>
+          <ul class="dated-list" role="list">
+            <li>
+              <span class="date">Present</span>
+              <span><strong>Ph.D., Civil &amp; Environmental Engineering</strong>, University of Maryland<br><span class="muted">M-Trail Lab, advised by Prof. Terry Yang — digital twins, AV safety, simulation (CARLA–SUMO), and vision–language models for edge-case evaluation.</span></span>
+            </li>
+            <li>
+              <span class="date">2023</span>
+              <span><strong>M.S., Electrical &amp; Computer Engineering</strong>, The Ohio State University<br><span class="muted">With Prof. Keith Redmill and Prof. Umit Özgüner; thesis on deep RL and adversarial pedestrian modeling (IEEE IV 2023).</span></span>
+            </li>
+            <li>
+              <span class="date">Undergrad</span>
+              <span><strong>B.E.</strong>, Zhejiang University<br><span class="muted">Engineering foundation before graduate study in the U.S.</span></span>
+            </li>
+          </ul>
+
+          <h2>Visitors</h2>
           <div class="globe-wrap">
             <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=Za8K4LovkkIiPQYim0sS3KGikoZJj1XVw-J9ySqprXA&amp;cl=ffffff&amp;w=a"></script>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- PUBLICATIONS -->
-      <section id="panel-publications" class="panel" role="tabpanel" hidden>
-        <div class="content-block">
-          <h2>Publications</h2>
-          <p class="prose intro">Full list on <a href="https://scholar.google.com/citations?user=0EVALfUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> (synced Aug 2026; cited by 53).</p>
+        <!-- PUBLICATIONS -->
+        <section id="panel-publications" class="panel" role="tabpanel" hidden>
+          <h2 class="panel-title">Publications</h2>
+          <p class="muted">Full list on <a href="https://scholar.google.com/citations?user=0EVALfUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> (synced Aug 2026; cited by 53).</p>
 
-          <h3 class="pub-subtitle">Published</h3>
-          <ul class="pub-list">
+          <h3>Published</h3>
+          <ul class="pub-list" role="list">
             <li class="pub-item">
               <span class="pub-title">INSIGHT: Enhancing Autonomous Driving Safety through Vision-Language Models on Context-Aware Hazard Detection and Reasoning</span>
-              <span class="pub-authors">D. Chen, Z. Zhang, L. Cheng, Y. Liu, X. T. Yang</span>
+              <span class="pub-authors"><b>D. Chen</b>, Z. Zhang, L. Cheng, Y. Liu, X. T. Yang</span>
               <span class="pub-venue">2026 IEEE Intelligent Vehicles Symposium Workshops (IV Workshops), pp. 2190–2197. <a href="https://arxiv.org/abs/2502.00262" target="_blank" rel="noopener noreferrer">arXiv:2502.00262</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Network Digital Untwinning: Towards Backward Optimization of Digital Twins</span>
-              <span class="pub-authors">Z. Zhang, D. Chen, A. Gao, M. Wang, M. Chen, M. Fang, X. Yang, Y. Liu</span>
+              <span class="pub-authors">Z. Zhang, <b>D. Chen</b>, A. Gao, M. Wang, M. Chen, M. Fang, X. Yang, Y. Liu</span>
               <span class="pub-venue">2026 IEEE 46th International Conference on Distributed Computing Systems (ICDCS), Seoul, South Korea, June 22–25. <a href="https://arxiv.org/abs/2605.00169" target="_blank" rel="noopener noreferrer">arXiv:2605.00169</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Reconstructing Physics-Informed Machine Learning for Traffic Flow Modeling: A Multi-Gradient Descent and Pareto Learning Approach</span>
-              <span class="pub-authors">Y. Z. Lei, Y. Gong, D. Chen, Y. Cheng, X. T. Yang</span>
+              <span class="pub-authors">Y. Z. Lei, Y. Gong, <b>D. Chen</b>, Y. Cheng, X. T. Yang</span>
               <span class="pub-venue">Transportation Research Part C: Emerging Technologies, vol. 180, 105344, 2025. <a href="https://arxiv.org/abs/2505.13241" target="_blank" rel="noopener noreferrer">arXiv:2505.13241</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Synergizing AI and Digital Twins for Next-Generation Network Optimization, Forecasting, and Security</span>
-              <span class="pub-authors">Z. Zhang, M. Fang, D. Chen, X. Yang, Y. Liu</span>
+              <span class="pub-authors">Z. Zhang, M. Fang, <b>D. Chen</b>, X. Yang, Y. Liu</span>
               <span class="pub-venue">IEEE Wireless Communications, vol. 32, no. 3, pp. 98–105, 2025.</span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Using Collision Momentum in Deep Reinforcement Learning–Based Adversarial Pedestrian Modeling</span>
-              <span class="pub-authors">D. Chen, E. Yurtsever, K. A. Redmill, Ü. Özgüner</span>
+              <span class="pub-authors"><b>D. Chen</b>, E. Yurtsever, K. A. Redmill, Ü. Özgüner</span>
               <span class="pub-venue">IEEE Intelligent Vehicles Symposium (IV), 2023, pp. 1–6.</span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Adversarial Pedestrian Modeling Based on Deep Reinforcement Learning Method by Using Collision Momentum</span>
-              <span class="pub-authors">D. Chen</span>
+              <span class="pub-authors"><b>D. Chen</b></span>
               <span class="pub-venue">Master’s Thesis, The Ohio State University, 2023.</span>
             </li>
           </ul>
 
-          <h3 class="pub-subtitle">Preprints &amp; Under Review</h3>
-          <ul class="pub-list">
+          <h3>Preprints &amp; under review</h3>
+          <ul class="pub-list" role="list">
             <li class="pub-item">
               <span class="pub-title">Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning</span>
-              <span class="pub-authors">Z. Zhang, M. Fang, D. Chen, Z. Liu, P. Khanduri, X. Yang, A. Das, Y. Liu</span>
-              <span class="pub-venue">arXiv:2607.08137, 2026.</span>
-              <span class="pub-links"><a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+              <span class="pub-authors">Z. Zhang, M. Fang, <b>D. Chen</b>, Z. Liu, P. Khanduri, X. Yang, A. Das, Y. Liu</span>
+              <span class="pub-venue">arXiv:2607.08137, 2026. <a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer">arXiv</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Customized Generative AI Agent for Transportation Engineering Practice: A Development and Continued Pre-training Guideline</span>
-              <span class="pub-authors">D. Chen, Y. Z. Lei, Z. Zhang, Y. Liu, X. Yang</span>
-              <span class="pub-venue">arXiv:2606.29014, 2026. Accepted by TRB Annual Meeting 2026; submitted to Journal of Transportation Engineering.</span>
-              <span class="pub-links"><a href="https://arxiv.org/abs/2606.29014" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+              <span class="pub-authors"><b>D. Chen</b>, Y. Z. Lei, Z. Zhang, Y. Liu, X. Yang</span>
+              <span class="pub-venue">arXiv:2606.29014, 2026. Accepted by TRB Annual Meeting 2026; submitted to Journal of Transportation Engineering. <a href="https://arxiv.org/abs/2606.29014" target="_blank" rel="noopener noreferrer">arXiv</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Act on What You See: Unlocking Safe Social Navigation in Vision-Language-Action Models</span>
-              <span class="pub-authors">Q. Wang, X. Wu, G. Shi, D. Chen, X. Yang, D. Manocha</span>
-              <span class="pub-venue">arXiv:2606.10495, 2026.</span>
-              <span class="pub-links"><a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+              <span class="pub-authors">Q. Wang, X. Wu, G. Shi, <b>D. Chen</b>, X. Yang, D. Manocha</span>
+              <span class="pub-venue">arXiv:2606.10495, 2026. <a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer">arXiv</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Digital Twins in Intelligent Transportation and Communication Systems: A Survey</span>
-              <span class="pub-authors">Z. Zhang, D. Chen, X. Yang, S. Mao, Y. Liu</span>
-              <span class="pub-venue">Preprint, Zenodo, March 2026. DOI: <a href="https://doi.org/10.5281/zenodo.19136071" target="_blank" rel="noopener noreferrer">10.5281/zenodo.19136071</a>.</span>
-              <span class="pub-links"><a href="https://zenodo.org/records/19136071" target="_blank" rel="noopener noreferrer">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.19136071" target="_blank" rel="noopener noreferrer">DOI</a></span>
+              <span class="pub-authors">Z. Zhang, <b>D. Chen</b>, X. Yang, S. Mao, Y. Liu</span>
+              <span class="pub-venue">Preprint, Zenodo, March 2026. <a href="https://zenodo.org/records/19136071" target="_blank" rel="noopener noreferrer">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.19136071" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.19136071</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Advanced Longitudinal Control and Collision Avoidance for High-Risk Edge Cases in Autonomous Driving</span>
-              <span class="pub-authors">D. Chen, Y. Gong, X. Yang</span>
-              <span class="pub-venue">arXiv:2504.18931, 2025. Accepted by TRB Annual Meeting 2026; submitted to IEEE Transactions on Intelligent Vehicles.</span>
-              <span class="pub-links"><a href="https://arxiv.org/abs/2504.18931" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+              <span class="pub-authors"><b>D. Chen</b>, Y. Gong, X. Yang</span>
+              <span class="pub-venue">arXiv:2504.18931, 2025. Accepted by TRB Annual Meeting 2026; submitted to IEEE Transactions on Intelligent Vehicles. <a href="https://arxiv.org/abs/2504.18931" target="_blank" rel="noopener noreferrer">arXiv</a></span>
             </li>
             <li class="pub-item">
               <span class="pub-title">Deep Reinforcement Learning for Advanced Longitudinal Control and Collision Avoidance in High-Risk Driving Scenarios</span>
-              <span class="pub-authors">D. Chen, Y. Gong, X. Yang</span>
-              <span class="pub-venue">arXiv:2404.19087, 2024. Accepted by TRB Annual Meeting 2026.</span>
-              <span class="pub-links"><a href="https://arxiv.org/abs/2404.19087" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+              <span class="pub-authors"><b>D. Chen</b>, Y. Gong, X. Yang</span>
+              <span class="pub-venue">arXiv:2404.19087, 2024. Accepted by TRB Annual Meeting 2026. <a href="https://arxiv.org/abs/2404.19087" target="_blank" rel="noopener noreferrer">arXiv</a></span>
             </li>
           </ul>
-        </div>
-      </section>
+        </section>
 
-      <!-- CV -->
-      <section id="panel-cv" class="panel" role="tabpanel" hidden>
-        <div class="content-block content-block--cv">
-          <h2>CV</h2>
-          <p class="prose intro cv-intro">
+        <!-- CV -->
+        <section id="panel-cv" class="panel" role="tabpanel" hidden>
+          <h2 class="panel-title">CV</h2>
+          <p class="muted">
             <a href="assets/DianweiChen_CV_v12.pdf" download="DianweiChen_CV_v12.pdf">Download</a> ·
             <a href="assets/DianweiChen_CV_v12.pdf" target="_blank" rel="noopener noreferrer">Open in new tab</a>
           </p>
-          <div class="cv-pdf-wrap">
-            <iframe class="cv-pdf-frame" title="CV (PDF)" src="assets/DianweiChen_CV_v12.pdf#view=FitH"></iframe>
-          </div>
-        </div>
-      </section>
+          <iframe class="pdf-frame" title="CV (PDF)" src="assets/DianweiChen_CV_v12.pdf#view=FitH"></iframe>
+        </section>
 
-      <!-- TRANSCRIPT -->
-      <section id="panel-transcript" class="panel" role="tabpanel" hidden>
-        <div class="content-block content-block--cv">
-          <h2>Transcript</h2>
-          <p class="prose intro cv-intro">
+        <!-- TRANSCRIPT -->
+        <section id="panel-transcript" class="panel" role="tabpanel" hidden>
+          <h2 class="panel-title">Transcript</h2>
+          <p class="muted">
             <a href="assets/unofficial-transcript.pdf" download="unofficial-transcript.pdf">Download</a> ·
             <a href="assets/unofficial-transcript.pdf" target="_blank" rel="noopener noreferrer">Open in new tab</a>
           </p>
-          <div class="cv-pdf-wrap">
-            <iframe class="cv-pdf-frame" title="Unofficial transcript (PDF)" src="assets/unofficial-transcript.pdf#view=FitH"></iframe>
-          </div>
-        </div>
-      </section>
+          <iframe class="pdf-frame" title="Unofficial transcript (PDF)" src="assets/unofficial-transcript.pdf#view=FitH"></iframe>
+        </section>
 
-      <!-- NEWS -->
-      <section id="panel-news" class="panel" role="tabpanel" hidden>
-        <div class="content-block">
-          <h2>News</h2>
-          <p class="prose intro">Recent updates — newest first.</p>
-          <ul class="news-list" role="list">
-            <li class="news-item">
-              <time class="news-date" datetime="2026-07"><span class="news-badge">NEW</span>Jul 2026</time>
-              <div class="news-body">
-                <strong class="news-headline">New preprint: twin-aware federated RL for AV security</strong>
-                <p class="news-text">Our paper <em>Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning</em> (with Z. Zhang, M. Fang, Z. Liu, P. Khanduri, X. Yang, A. Das, Y. Liu) is now on arXiv — defending collaborative AV learning against poisoning attacks with twin-aware FRL.</p>
-                <p class="news-links"><a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer">arXiv:2607.08137</a> · <a href="#" class="nav-inline" data-tab="publications">Publications</a></p>
+        <!-- NEWS -->
+        <section id="panel-news" class="panel" role="tabpanel" hidden>
+          <h2 class="panel-title">News</h2>
+          <ul class="dated-list news-list" role="list">
+            <li>
+              <time class="date" datetime="2026-07">Jul 2026</time>
+              <div>
+                <strong>New preprint: twin-aware federated RL for AV security</strong>
+                <p>Our paper <em>Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning</em> (with Z. Zhang, M. Fang, Z. Liu, P. Khanduri, X. Yang, A. Das, Y. Liu) is now on arXiv — defending collaborative AV learning against poisoning attacks with twin-aware FRL. <a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener noreferrer">arXiv:2607.08137</a></p>
               </div>
             </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-06">Jun 2026</time>
-              <div class="news-body">
-                <strong class="news-headline">Transportation generative AI agent guideline on arXiv</strong>
-                <p class="news-text">Our paper <em>Customized Generative AI Agent for Transportation Engineering Practice: A Development and Continued Pre-training Guideline</em> (with Y. Z. Lei, Z. Zhang, Y. Liu, X. Yang) is now available as arXiv:2606.29014 — also accepted at TRB Annual Meeting 2026.</p>
-                <p class="news-links"><a href="https://arxiv.org/abs/2606.29014" target="_blank" rel="noopener noreferrer">arXiv:2606.29014</a> · <a href="#" class="nav-inline" data-tab="publications">Publications</a></p>
+            <li>
+              <time class="date" datetime="2026-06">Jun 2026</time>
+              <div>
+                <strong>Transportation generative AI agent guideline on arXiv</strong>
+                <p>Our paper <em>Customized Generative AI Agent for Transportation Engineering Practice: A Development and Continued Pre-training Guideline</em> (with Y. Z. Lei, Z. Zhang, Y. Liu, X. Yang) is now available as arXiv:2606.29014 — also accepted at TRB Annual Meeting 2026. <a href="https://arxiv.org/abs/2606.29014" target="_blank" rel="noopener noreferrer">arXiv:2606.29014</a></p>
               </div>
             </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-06">Jun 2026</time>
-              <div class="news-body">
-                <strong class="news-headline">New preprint: SALSA for safe social navigation</strong>
-                <p class="news-text">Our paper <em>Act on What You See: Unlocking Safe Social Navigation in Vision-Language-Action Models</em> (with Q. Wang, X. Wu, G. Shi, X. Yang, D. Manocha) is now on arXiv — SALSA aligns VLA latent representations with action heads for anticipatory, socially aware robot navigation.</p>
-                <p class="news-links"><a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer">arXiv:2606.10495</a> · <a href="#" class="nav-inline" data-tab="publications">Publications</a></p>
+            <li>
+              <time class="date" datetime="2026-06">Jun 2026</time>
+              <div>
+                <strong>New preprint: SALSA for safe social navigation</strong>
+                <p>Our paper <em>Act on What You See: Unlocking Safe Social Navigation in Vision-Language-Action Models</em> (with Q. Wang, X. Wu, G. Shi, X. Yang, D. Manocha) is now on arXiv — SALSA aligns VLA latent representations with action heads for anticipatory, socially aware robot navigation. <a href="https://arxiv.org/abs/2606.10495" target="_blank" rel="noopener noreferrer">arXiv:2606.10495</a></p>
               </div>
             </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-05">May 2026</time>
-              <div class="news-body">
-                <strong class="news-headline">INSIGHT published at IEEE IV 2026 Workshops</strong>
-                <p class="news-text">Our paper <em>INSIGHT: Enhancing Autonomous Driving Safety through Vision-Language Models on Context-Aware Hazard Detection and Reasoning</em> (with Z. Zhang, L. Cheng, Y. Liu, X. T. Yang) appears in the 2026 IEEE Intelligent Vehicles Symposium Workshops (IV Workshops), pp. 2190–2197.</p>
-                <p class="news-links"><a href="https://arxiv.org/abs/2502.00262" target="_blank" rel="noopener noreferrer">arXiv:2502.00262</a> · <a href="#" class="nav-inline" data-tab="publications">Publications</a></p>
+            <li>
+              <time class="date" datetime="2026-05">May 2026</time>
+              <div>
+                <strong>INSIGHT published at IEEE IV 2026 Workshops</strong>
+                <p>Our paper <em>INSIGHT: Enhancing Autonomous Driving Safety through Vision-Language Models on Context-Aware Hazard Detection and Reasoning</em> (with Z. Zhang, L. Cheng, Y. Liu, X. T. Yang) appears in the 2026 IEEE Intelligent Vehicles Symposium Workshops (IV Workshops), pp. 2190–2197. <a href="https://arxiv.org/abs/2502.00262" target="_blank" rel="noopener noreferrer">arXiv:2502.00262</a></p>
               </div>
             </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-05">May 2026</time>
-              <div class="news-body">
-                <strong class="news-headline">Network Digital Untwinning accepted at IEEE ICDCS 2026</strong>
-                <p class="news-text">Our paper <em>Network Digital Untwinning: Towards Backward Optimization of Digital Twins</em> (with Z. Zhang, A. Gao, M. Wang, M. Chen, M. Fang, X. Yang, Y. Liu) has been accepted to the 2026 IEEE 46th International Conference on Distributed Computing Systems (ICDCS) in Seoul, June 22–25, 2026.</p>
-                <p class="news-links"><a href="https://arxiv.org/abs/2605.00169" target="_blank" rel="noopener noreferrer">arXiv:2605.00169</a> · <a href="#" class="nav-inline" data-tab="publications">Publications</a></p>
+            <li>
+              <time class="date" datetime="2026-05">May 2026</time>
+              <div>
+                <strong>Network Digital Untwinning accepted at IEEE ICDCS 2026</strong>
+                <p>Our paper <em>Network Digital Untwinning: Towards Backward Optimization of Digital Twins</em> (with Z. Zhang, A. Gao, M. Wang, M. Chen, M. Fang, X. Yang, Y. Liu) has been accepted to the 2026 IEEE 46th International Conference on Distributed Computing Systems (ICDCS) in Seoul, June 22–25, 2026. <a href="https://arxiv.org/abs/2605.00169" target="_blank" rel="noopener noreferrer">arXiv:2605.00169</a></p>
               </div>
             </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-03-20">Mar 2026</time>
-              <div class="news-body">
-                <strong class="news-headline">Digital twin survey on Zenodo</strong>
-                <p class="news-text">Our survey <em>Digital Twins in Intelligent Transportation and Communication Systems: A Survey</em> (with Z. Zhang, X. T. Yang, S. Mao, Y. Liu) is available as a preprint on Zenodo — taxonomy of SV-DT, CV-DT, ENV-DT, NET-DT, SAFE-DT, and Twin of Twins (ToT).</p>
-                <p class="news-links"><a href="https://zenodo.org/records/19136071" target="_blank" rel="noopener noreferrer">Zenodo record</a> · <a href="https://doi.org/10.5281/zenodo.19136071" target="_blank" rel="noopener noreferrer">DOI</a></p>
+            <li>
+              <time class="date" datetime="2026-03-20">Mar 2026</time>
+              <div>
+                <strong>Digital twin survey on Zenodo</strong>
+                <p>Our survey <em>Digital Twins in Intelligent Transportation and Communication Systems: A Survey</em> (with Z. Zhang, X. T. Yang, S. Mao, Y. Liu) is available as a preprint on Zenodo — taxonomy of SV-DT, CV-DT, ENV-DT, NET-DT, SAFE-DT, and Twin of Twins (ToT). <a href="https://zenodo.org/records/19136071" target="_blank" rel="noopener noreferrer">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.19136071" target="_blank" rel="noopener noreferrer">DOI</a></p>
               </div>
             </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-01">2026</time>
-              <div class="news-body">
-                <strong class="news-headline">TRB Annual Meeting 2026</strong>
-                <p class="news-text">Multiple works accepted for presentation at the Transportation Research Board Annual Meeting 2026 — see the <a href="#" class="nav-inline" data-tab="publications">Publications</a> tab for details.</p>
+            <li>
+              <time class="date" datetime="2026-01">2026</time>
+              <div>
+                <strong>TRB Annual Meeting 2026</strong>
+                <p>Multiple works accepted for presentation at the Transportation Research Board Annual Meeting 2026 — see <a href="#" class="nav-inline" data-tab="publications">Publications</a> for details.</p>
               </div>
             </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2025">2025</time>
-              <div class="news-body">
-                <strong class="news-headline">Publications &amp; ongoing work</strong>
-                <p class="news-text">New and under-review work on longitudinal control, physics-informed traffic modeling, VLM-based hazard detection, and generative AI for transportation practice — see <a href="#" class="nav-inline" data-tab="publications">Publications</a>.</p>
+            <li>
+              <time class="date" datetime="2025">2025</time>
+              <div>
+                <strong>Publications &amp; ongoing work</strong>
+                <p>New and under-review work on longitudinal control, physics-informed traffic modeling, VLM-based hazard detection, and generative AI for transportation practice — see <a href="#" class="nav-inline" data-tab="publications">Publications</a>.</p>
               </div>
             </li>
           </ul>
-        </div>
-      </section>
+        </section>
 
-      <!-- SERVICES -->
-      <section id="panel-services" class="panel" role="tabpanel" hidden>
-        <div class="content-block">
-          <h2>Services</h2>
-          <p class="prose intro">Academic and professional service.</p>
+        <!-- SERVICES -->
+        <section id="panel-services" class="panel" role="tabpanel" hidden>
+          <h2 class="panel-title">Services</h2>
 
-          <h3 class="service-subtitle">Reviewer</h3>
-          <ul class="service-list">
+          <h3>Reviewer</h3>
+          <ul class="plain-list" role="list">
             <li>IEEE Intelligent Vehicles Symposium (IV)</li>
             <li>IEEE Intelligent Transportation Systems Conference (ITSC)</li>
             <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</li>
@@ -402,63 +306,42 @@
             <li>Transportation Research Board Annual Meeting (TRB)</li>
           </ul>
 
-          <h3 class="service-subtitle">Teaching Assistant</h3>
-          <ul class="service-list">
+          <h3>Teaching assistant</h3>
+          <ul class="plain-list" role="list">
             <li>ENCE370 Introduction to Transportation Engineering and Planning (UMD, 3 credits)</li>
           </ul>
 
-          <h3 class="service-subtitle">Open source</h3>
-          <ul class="service-list">
+          <h3>Open source</h3>
+          <ul class="plain-list" role="list">
             <li><a href="https://github.com/M-trail/NSF_OAC" target="_blank" rel="noopener noreferrer">M-trail/NSF_OAC</a>: Stochastic Simulation Platform for AV Safety in Winter (CARLA-SUMO, PRGP)</li>
           </ul>
-        </div>
-      </section>
+        </section>
 
-      <!-- PERSONAL -->
-      <section id="panel-personal" class="panel" role="tabpanel" hidden>
-        <div class="content-block">
-          <h2>Personal</h2>
-          <div class="terps-strip terps-strip--small" role="presentation">
-            <img src="assets/maryland-under-armour-football-uniforms-pride-2013_900xx960-539-0-74.jpg" alt="">
-            <span class="terps-badge">Maryland Terrapins · Fear the Turtle</span>
+        <!-- PERSONAL -->
+        <section id="panel-personal" class="panel" role="tabpanel" hidden>
+          <h2 class="panel-title">Personal</h2>
+          <div class="prose">
+            <p>When I'm not working on autonomous vehicles, I'm happily spending time with our playful Golden Retriever, Max.</p>
+            <p>I enjoy building open-source tools for the AV community and advancing safe and trustworthy AI-driven transportation systems. Proud to be a Terp.</p>
+            <p class="muted">Coding · Golden Retriever · Football · Open Source · Simulation</p>
           </div>
-          <div class="personal-grid">
-            <figure class="personal-photo">
+          <div class="photo-row">
+            <figure>
               <img src="assets/selfie.jpg" alt="Dianwei Chen">
             </figure>
-            <div>
-              <div class="prose">
-                <p>When I'm not working on autonomous vehicles, I'm happily spending time with our playful Golden Retriever, <strong>Max</strong>.</p>
-                <p>I enjoy building open-source tools for the AV community and advancing safe and trustworthy AI-driven transportation systems. <strong class="terps-proud">Proud to be a Terp.</strong></p>
-              </div>
-              <div class="hobby-tags">
-                <span class="hobby-tag">Coding</span>
-                <span class="hobby-tag">Golden Retriever</span>
-                <span class="hobby-tag">Football</span>
-                <span class="hobby-tag">Open Source</span>
-                <span class="hobby-tag">Simulation</span>
-              </div>
-              <figure class="personal-photo personal-photo--max">
-                <img src="assets/max.jpg" alt="Max the Golden Retriever">
-              </figure>
-              <div class="personal-links">
-                <a href="mailto:dwchen98@umd.edu">✉ Email</a>
-                <a href="https://scholar.google.com/citations?user=0EVALfUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-                <a href="https://github.com/DianweiCHEN" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://www.linkedin.com/in/dianwei-chen-513092185/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              </div>
-            </div>
+            <figure>
+              <img src="assets/max.jpg" alt="Max the Golden Retriever">
+              <figcaption>Max</figcaption>
+            </figure>
           </div>
-        </div>
-      </section>
-        </main>
+        </section>
+      </main>
 
-        <footer class="site-footer">
-          <p>&copy; <span id="footer-year">2026</span> Dianwei Chen · <a href="https://cee.umd.edu" target="_blank" rel="noopener noreferrer">Department of Civil and Environmental Engineering</a> · University of Maryland, College Park</p>
-        </footer>
-      </div>
+      <footer class="site-footer">
+        <p>&copy; <span id="footer-year">2026</span> Dianwei Chen · <a href="https://cee.umd.edu" target="_blank" rel="noopener noreferrer">Department of Civil and Environmental Engineering</a>, University of Maryland, College Park</p>
+      </footer>
     </div>
   </div>
-  <script src="script.js?v=20260630"></script>
+  <script src="script.js?v=20261214"></script>
 </body>
 </html>
